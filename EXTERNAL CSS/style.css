@@ -1,0 +1,14 @@
+h1{
+    text-align: center;
+    color: rgb(255, 255, 0);
+    background-color: rgb(27, 27, 2);
+}
+p
+{
+    color: rgb(255, 0, 0);
+    font-size: 18px;
+    background-color: rgb(5, 20, 158);
+}
+body{
+    background-color: rgb(221, 196, 196);
+}
